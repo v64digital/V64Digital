@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="Service pages">
+  <rect width="1200" height="630" fill="#0F3568"/>
+  <g fill="#38BDF8" fill-opacity="0.16">
+    <rect x="760" y="120" width="340" height="110" rx="20"/><rect x="760" y="260" width="340" height="110" rx="20"/><rect x="760" y="400" width="340" height="110" rx="20"/>
+  </g>
+  <g fill="#38BDF8"><rect x="790" y="155" width="100" height="12" rx="6"/><rect x="790" y="295" width="140" height="12" rx="6"/><rect x="790" y="435" width="120" height="12" rx="6"/></g>
+  <text x="90" y="260" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4">V64 DIGITAL · STRUCTURE</text>
+  <text x="90" y="360" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800">Service pages</text>
+  <text x="90" y="440" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800">that answer</text>
+</svg>

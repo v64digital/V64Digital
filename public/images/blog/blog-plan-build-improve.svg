@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="Plan, build, improve">
+  <rect width="1200" height="630" fill="#174A8B"/>
+  <circle cx="1040" cy="90" r="230" fill="#38BDF8" fill-opacity="0.18"/>
+  <circle cx="180" cy="590" r="280" fill="#38BDF8" fill-opacity="0.12"/>
+  <path d="M120 150h960M120 300h960M120 450h960" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="90" y="250" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4">V64 DIGITAL · GUIDE</text>
+  <text x="90" y="360" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800">Plan. Build.</text>
+  <text x="90" y="440" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800">Improve.</text>
+  <rect x="90" y="500" width="220" height="8" rx="4" fill="#38BDF8"/>
+</svg>

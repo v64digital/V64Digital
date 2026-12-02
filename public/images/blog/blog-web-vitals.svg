@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="Core Web Vitals">
+  <rect width="1200" height="630" fill="#174A8B"/>
+  <circle cx="1000" cy="100" r="220" fill="#38BDF8" fill-opacity="0.16"/>
+  <path d="M760 470c60-150 120-220 180-260 70 40 130 120 190 260" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="940" cy="210" r="16" fill="#38BDF8"/><circle cx="1000" cy="320" r="16" fill="#38BDF8"/><circle cx="1060" cy="420" r="16" fill="#38BDF8"/>
+  <text x="90" y="260" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4">V64 DIGITAL · PERFORMANCE</text>
+  <text x="90" y="360" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800">Web Vitals,</text>
+  <text x="90" y="440" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800">plainly explained</text>
+</svg>
